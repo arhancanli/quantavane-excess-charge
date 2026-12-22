@@ -17,7 +17,7 @@ of the number of electrons. The repulsion is bounded for $N$ points directly by 
 Consider $H_{N,Z}=\sum_{i=1}^N\big(-\tfrac12\Delta_i-\tfrac Z{|x_i|}\big)+\sum_{i<j}\tfrac1{|x_i-x_j|}$ on antisymmetric functions of $N$ particles of spin $\frac12$,
 with $E_N=\inf\operatorname{spec}H_{N,Z}$ and $N_c(Z)=\max\{N:E_N<E_{N-1}\}$. Lieb proved $N_c(Z)<2Z+1$ \cite{Lieb84}, Nam $N_c(Z)<1.22Z+3Z^{1/3}$ \cite{Nam12}, and Hundertmark,
 Pattakos and Schulz $N_c(Z)<1.1185Z+3.90Z^{1/3}+\dots$ \cite{HPS}. In December 2026 Kawane announced $1.08667Z+3.3475Z^{1/3}+0.056$ and a table for
-$4\le Z\le118$ \cite{Kawane}, and Hu $(2500/2297)Z+3.91Z^{1/3}$ with a formal proof in Lean \cite{FormalChem}. Asymptotic neutrality is due to Lieb, Sigal, Simon and
+$4\le Z\le118$ \cite{Kawane}, and Hu $(2500/2297)Z+3.91Z^{1/3}$ with Lean-checked radial certificates \cite{FormalChem}. Asymptotic neutrality is due to Lieb, Sigal, Simon and
 Thirring \cite{LSST}; a manuscript of OpenAI states $N_c\le Z+C$ without a value for $C$ \cite{OpenAI}. We have not checked the proofs of the 2026 preprints.
 \begin{theorem}\label{main} $N_c(Z)<1.0774\,Z+7.59$ for every real $Z>0$.\end{theorem}
 Table~\ref{tab} compares the element values. They improve on \cite{Kawane} for $19\le Z\le118$, agree for $Z=7,11,12,16,17,18$ and are weaker for $Z=4,5,6,8,9,10,13,14,15$.
