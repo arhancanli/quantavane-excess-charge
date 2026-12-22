@@ -1,0 +1,1 @@
+s=2.5 L=12 cap=0.865270 safe=0.865270 CONST=1.155709 H0=1.38 terms=27 rounds=1 rows=208 cols=123 t=0 CONVERGED

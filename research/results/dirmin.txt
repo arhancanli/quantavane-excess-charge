@@ -1,0 +1,8 @@
+s=3.0 N=100 true-min(found)=86.8558 starts=348 radii quantiles [0.866 0.934 1.    1.646 1.658]
+s=3.0 N=123 true-min(found)=107.7009 starts=247 radii quantiles [0.713 0.736 1.    1.502 1.517]
+s=3.0 N=98 true-min(found)=85.0435 starts=392 radii quantiles [0.867 0.939 1.    1.654 1.656]
+s=3.0 N=90 true-min(found)=77.8013 starts=525 radii quantiles [0.939 0.953 1.    1.661 1.671]
+s=3.0 N=140 true-min(found)=123.1222 starts=186 radii quantiles [0.698 0.724 1.    1.503 1.513]
+s=2.58 N=45 true-min(found)=36.9242 starts=1480 radii quantiles [0.921 0.932 1.    1.766 1.786]
+s=2.58 N=59 true-min(found)=49.2741 starts=830 radii quantiles [0.958 0.969 1.    1.858 1.869]
+s=2.58 N=67 true-min(found)=56.3660 starts=626 radii quantiles [0.932 0.945 1.    1.846 1.862]

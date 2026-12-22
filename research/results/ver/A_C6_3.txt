@@ -1,0 +1,1 @@
+part (3, 6): PASS cells=3393 min lower bound=5.947e-01 t=0s

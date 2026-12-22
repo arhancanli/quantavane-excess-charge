@@ -1,0 +1,2 @@
+tail u>=U: True
+part (5, 6): PASS cells=3393 min lower bound=2.542e+03 t=0s

@@ -1,0 +1,69 @@
+\documentclass[11pt]{amsart}
+\usepackage[a4paper,margin=2.6cm]{geometry}
+\usepackage{amssymb,booktabs,hyperref}
+\newtheorem{theorem}{Theorem}\newtheorem{lemma}[theorem]{Lemma}\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\R}{\mathbb{R}}\newcommand{\Tr}{\operatorname{Tr}}\newcommand{\re}{\operatorname{Re}}
+\title{The Pauli principle in the kinetic term and the excess charge of atoms}
+\author{Arhan Canli}\address{Quantavane}\email{arhan@quantavane.com}
+\begin{document}
+\begin{abstract}
+Let $N_c(Z)$ be the largest number of electrons that a nucleus of charge $Z$ can bind. We prove $N_c(Z)<1.0774\,Z+7.59$ for all $Z>0$, and sharper
+values for each element. In the Benguria--Lieb--Nam argument with weight $|x|^s$ the kinetic term has been bounded by Hardy's inequality for each electron. We
+bound it through $0\le\gamma\le1$: for $s>2$ its negative part is at most a constant times $\langle\sum|x_i|^{s-1}\rangle^{(s-2)/(s-1)}$, with a constant independent
+of the number of electrons. The repulsion is bounded for $N$ points directly by a linear program on $\R\times S^2$, whose solutions are verified in interval arithmetic.
+\end{abstract}
+\maketitle
+\section{Introduction}
+Consider $H_{N,Z}=\sum_{i=1}^N\big(-\tfrac12\Delta_i-\tfrac Z{|x_i|}\big)+\sum_{i<j}\tfrac1{|x_i-x_j|}$ on antisymmetric functions of $N$ particles of spin $\frac12$,
+with $E_N=\inf\operatorname{spec}H_{N,Z}$ and $N_c(Z)=\max\{N:E_N<E_{N-1}\}$. Lieb proved $N_c(Z)<2Z+1$ \cite{Lieb84}, Nam $N_c(Z)<1.22Z+3Z^{1/3}$ \cite{Nam12}, and Hundertmark,
+Pattakos and Schulz $N_c(Z)<1.1185Z+3.90Z^{1/3}+\dots$ \cite{HPS}. In December 2026 Kawane announced $1.08667Z+3.3475Z^{1/3}+0.056$ and a table for
+$4\le Z\le118$ \cite{Kawane}, and a contribution to FormalChem $(2500/2297)Z+3.91Z^{1/3}$ \cite{FormalChem}. Asymptotic neutrality is due to Lieb, Sigal, Simon and
+Thirring \cite{LSST}; a manuscript of OpenAI states $N_c\le Z+C$ without a value for $C$ \cite{OpenAI}. We have not checked the proofs of the 2026 preprints.
+\begin{theorem}\label{main} $N_c(Z)<1.0774\,Z+7.59$ for every real $Z>0$.\end{theorem}
+Table~\ref{tab} compares the element values. They improve on \cite{Kawane} for $19\le Z\le118$, agree for $Z=7,11,12,16,17,18$ and are weaker for $Z=4,5,6,8,9,10,13,14,15$.
+\begin{table}[ht]\begin{tabular}{lrrrrrrr}\toprule
+ & Ne & Ar & Fe & Xe & Au & U & Og\\\midrule
+\cite{HPS,Nam12} & 18 & 29 & 40 & 75 & 105 & 120 & 151\\ \cite{Kawane} & 13 & 23 & 34 & 66 & 95 & 110 & 139\\ this paper & 14 & 23 & 32 & 64 & 91 & 105 & 134\\\bottomrule
+\end{tabular}\caption{Upper bounds for $N_c(Z)$.}\label{tab}\end{table}
+\section{The repulsion}
+\begin{theorem}\label{points} Let $s>1$, $\beta\in\R$, and let $H(u,t)=\sum_jc_jP_{l_j}(\cos t)\cos(k_ju)e^{-u^2/(2g_j^2)}$ be a finite sum with $c_j\ge0$ and $H_0=\sum_jc_j$. If
+\begin{equation}\label{P}\frac{\cosh(su/2)}{\sqrt{2(\cosh u-\cos t)}}-\beta\cosh\tfrac{(s-1)u}2\ \ge\ H(u,t)\qquad\text{for all }(u,t)\in\R\times[0,\pi]\setminus\{(0,0)\},\end{equation}
+then for all $N\ge2$ and distinct nonzero $x_1,\dots,x_N\in\R^3$
+\[\sum_{i<j}\frac{|x_i|^s+|x_j|^s}{|x_i-x_j|}\ \ge\ \big(\beta(N-1)-H_0\big)\sum_i|x_i|^{s-1}.\]\end{theorem}
+\begin{proof} Put $u=\log|x|-\log|y|$, let $t$ be the angle between $x$ and $y$, and $m(x)=|x|^{(s-1)/2}$. Since $|x-y|^2=2|x||y|(\cosh u-\cos t)$, the first term of \eqref{P} times
+$m(x)m(y)$ is $(|x|^s+|y|^s)/(2|x-y|)$, and $m(x)m(y)\cosh((s-1)u/2)=(|x|^{s-1}+|y|^{s-1})/2$. By the addition theorem, the positivity of the Fourier transform of
+$\cos(ku)e^{-u^2/2g^2}$ and Schur's theorem, $H$ is a positive definite kernel on $\R\times S^2$. Multiply \eqref{P} by $m(x_i)m(x_j)$ and sum over $i\ne j$: the right side is at least
+$-H_0\sum_im(x_i)^2$.\end{proof}
+\section{The kinetic term}
+Let $p=s-1$ and $A_s=\frac12\re|x|^s(-\Delta)$ on $L^2(\R^3;\mathbb C^2)$.
+\begin{lemma}\label{pauli} Let $s>2$ and let $S_s$ be the sum of the absolute values of the negative eigenvalues of $A_s+|x|^p$. Then $S_s<\infty$, and if $0\le\gamma\le1$ and
+$M=\Tr|x|^p\gamma<\infty$,\[\Tr A_s\gamma\ \ge\ -\frac p{p-1}\big((p-1)S_s\big)^{1/p}M^{(p-1)/p}.\]\end{lemma}
+\begin{proof} The dilation $x\mapsto x/\mu$ maps $A_s+\mu|x|^p$ to $\mu^{-(s-2)}(A_s+|x|^p)$, so $\Tr(A_s+\mu|x|^p)\gamma\ge-S_s\mu^{-(s-2)}$ for all $\mu>0$; choose
+$\mu=((p-1)S_s/M)^{1/p}$. With $f=|x|^{-s/2}r^{-1/2}h(\log r)Y_{lm}$, $u=\log r$ and $a_l=(l+\frac12)^2-\frac{s^2}4$,
+\[\langle f,A_sf\rangle=\tfrac12\int|h'|^2+a_l|h|^2\,du,\quad\int|x|^p|f|^2=\int e^u|h|^2du,\quad\int|f|^2=\int e^{-(s-2)u}|h|^2du.\]
+Hence only $l+\frac12<\frac s2$ contributes, and by Sylvester's law $S_s=\sum_l2(2l+1)\int_0^\infty N_l(\tau)d\tau$, where $N_l(\tau)$ is the number of negative eigenvalues of
+$-\frac12\partial_u^2+\frac{a_l}2+e^u+\tau e^{-(s-2)u}$. The potential grows at both ends, $N_l(\tau)=O(\log\frac1\tau)$ as $\tau\to0$, and $N_l(\tau)=0$ for large $\tau$.\end{proof}
+Numerically $S_3=0.19488$ and $S_4=0.44640$; we prove $S_3\le0.1992$ and $S_4\le0.4732$.
+\section{Proof of Theorem \ref{main}}
+Let $\psi$ be a ground state for $E_N<E_{N-1}$, with one-body density matrix $\gamma$, density $\rho$ and $M=\int|x|^p\rho$. Pairing the equation with $|x_k|^s\psi$, summing over $k$ and
+using Theorem \ref{points} gives $(\beta(N-1)-H_0-Z)M+\Tr A_s\gamma\le0$. By Lemma \ref{pauli}, $\beta(N-1)-H_0-Z\le\frac p{p-1}((p-1)S_s)^{1/p}M^{-1/p}$. As in \cite{Nam12,HPS}, Lieb's
+inequality \cite{Lieb76}, the Lieb--Thirring inequality with ratio $R=1.456$ \cite{FHJN}, the virial theorem and $-E_N\le(3/2)^{1/3}Z^2N^{1/3}$ give
+$(M/N)^{-1/p}\le C_p^{-1/p}\sqrt5\,(2R/9\pi^2)^{1/3}ZN^{-2/3}$. Therefore
+\[\beta(N-1)-H_0\le Z\big(1+\Lambda_sN^{-2/3-1/p}\big),\qquad\Lambda_s=\tfrac p{p-1}\big((p-1)S_s\big)^{1/p}C_p^{-1/p}\sqrt5\,\big(\tfrac{2R}{9\pi^2}\big)^{1/3}.\]
+For $s=4$ the exponent is $-1$, and \eqref{P} holds with $\beta=0.92817$, $H_0=4.0211$. If $N\ge Z/\beta$ then $N\le Z/\beta+1+H_0/\beta+\Lambda_4<1.0774Z+7.59$.\qed
+\section{Verification}
+Inequality \eqref{P} is proved for sixteen certificates by two separately written interval programs; the constants $S_s$ are bounded by Neumann bracketing and exact node counts in ball
+arithmetic. Certificates and programs: \url{https://github.com/arhancanli/quantavane-excess-charge}.
+\subsection*{Use of AI} The searches, proofs, programs and text were produced by AI agents (Claude, by Anthropic) under the author's direction. The author takes responsibility for the content.
+\begin{thebibliography}{99}\small
+\bibitem{Lieb76} E. H. Lieb, \emph{The stability of matter}, Rev. Modern Phys. 48 (1976), 553--569.
+\bibitem{Lieb84} E. H. Lieb, \emph{Bound on the maximum negative ionization of atoms and molecules}, Phys. Rev. A 29 (1984), 3018--3028.
+\bibitem{LSST} E. H. Lieb, I. M. Sigal, B. Simon, W. Thirring, \emph{Approximate neutrality of large-$Z$ ions}, Comm. Math. Phys. 116 (1988), 635--644.
+\bibitem{Nam12} P. T. Nam, \emph{New bounds on the maximum ionization of atoms}, Comm. Math. Phys. 312 (2012), 427--445.
+\bibitem{FHJN} R. L. Frank, D. Hundertmark, M. Jex, P. T. Nam, \emph{The Lieb--Thirring inequality revisited}, arXiv:1808.09017.
+\bibitem{HPS} D. Hundertmark, N. Pattakos, M. R. Schulz, \emph{On the excess charge problem of atoms}, arXiv:2504.18487.
+\bibitem{Kawane} R. R. Kawane, Zenodo (2026), doi:10.5281/zenodo.24988799.
+\bibitem{FormalChem} hukq16, FormalChem pull request 35 (11 December 2026).
+\bibitem{OpenAI} OpenAI, \emph{Uniform excess charge for Coulomb molecules and the outer radius of neutral atoms}, 24 September 2026.
+\end{thebibliography}
+\end{document}

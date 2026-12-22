@@ -1,0 +1,2 @@
+tail PASS 2.56e+04
+B part 6/7: PASS cells=8000 min=3.47e+03 t=1s

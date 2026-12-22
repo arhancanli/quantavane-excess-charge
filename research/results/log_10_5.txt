@@ -1,0 +1,13 @@
+D 10 al 5.0 nF 50
+  it0 C=0.632449 AlmostSolved viol(i)=3.27e-09 viol(ii)=6.55e-01 ncons=351,351 trP=1e+05 t=3
+  it1 C=0.750470 Solved viol(i)=-6.79e-09 viol(ii)=3.02e+01 ncons=67,164 trP=1e+05 t=5
+  it2 C=0.790314 Solved viol(i)=-7.18e-10 viol(ii)=4.30e+00 ncons=67,110 trP=1.7e+04 t=6
+  it3 C=1.306588 AlmostSolved viol(i)=1.84e-08 viol(ii)=2.17e-01 ncons=67,118 trP=388 t=6
+  it4 C=1.506105 AlmostSolved viol(i)=1.94e-02 viol(ii)=9.15e-02 ncons=67,160 trP=44.8 t=7
+  it5 C=1.543738 AlmostSolved viol(i)=1.23e-03 viol(ii)=9.12e-02 ncons=68,207 trP=16 t=8
+  it6 C=1.552155 AlmostSolved viol(i)=1.31e-04 viol(ii)=6.48e-02 ncons=69,242 trP=19.6 t=9
+  it7 C=1.555304 Solved viol(i)=3.15e-05 viol(ii)=1.69e-02 ncons=70,282 trP=17.1 t=10
+  it8 C=1.556252 AlmostSolved viol(i)=1.37e-05 viol(ii)=4.72e-03 ncons=72,322 trP=20.7 t=11
+  it9 C=1.556697 AlmostSolved viol(i)=7.70e-08 viol(ii)=4.80e-04 ncons=74,369 trP=19.6 t=12
+  it10 C=1.556788 Solved viol(i)=7.13e-08 viol(ii)=1.88e-04 ncons=74,414 trP=19.5 t=13
+  it11 C=1.556825 AlmostSolved viol(i)=7.68e-08 viol(ii)=7.89e-05 ncons=74,448 trP=19.3 t=14

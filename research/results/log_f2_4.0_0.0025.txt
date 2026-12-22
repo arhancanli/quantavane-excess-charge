@@ -1,0 +1,1 @@
+s=4.0 L=12 cap=0.928470 safe=0.928466 CONST=1.077045 H0=4.02 terms=55 rounds=22 rows=334 cols=1002 t=14 more

@@ -1,0 +1,5 @@
+s=2.0 L=12 cap=0.831138 safe=0.831136 CONST=1.203172 H0=1.01 terms=30 rounds=8 rows=254 cols=151 t=0 CONVERGED
+s=2.5 L=12 cap=0.865271 safe=0.865269 CONST=1.155710 H0=1.38 terms=28 rounds=9 rows=208 cols=129 t=0 CONVERGED
+s=3.0 L=12 cap=0.890981 safe=0.890994 CONST=1.122342 H0=1.90 terms=29 rounds=10 rows=213 cols=160 t=0 CONVERGED
+s=3.5 L=12 cap=0.908565 safe=0.908565 CONST=1.100637 H0=2.43 terms=31 rounds=12 rows=247 cols=275 t=1 CONVERGED
+s=4.0 L=12 cap=0.922583 safe=0.922582 CONST=1.083915 H0=3.08 terms=36 rounds=30 rows=305 cols=835 t=7 CONVERGED
