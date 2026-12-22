@@ -35,7 +35,7 @@ Against Kawane's table the values here are smaller for `Z = 19, ..., 118`, equal
 - E. H. Lieb, Phys. Rev. A 29 (1984): `N_c < 2Z + 1`, and the method, after R. Benguria. P. T. Nam, Comm. Math. Phys. 312 (2012): `1.22 Z + 3 Z^(1/3)`.
 - D. Hundertmark, N. Pattakos, M. R. Schulz, arXiv:2504.18487 (2025): `1.1185 Z + 3.90 Z^(1/3) + ...`; the general weight `|x|^s` and the reduction used here are theirs.
 - R. R. Kawane, doi:10.5281/zenodo.24988799 (9 December 2026): the formula and table quoted above, still the best values known to us for nine light elements.
-- FormalChem pull request 35 (hukq16, 11 December 2026): `(2500/2297) Z + 3.91 Z^(1/3)`, with Lean-checked radial certificates.
+- K. Hu, doi:10.5281/zenodo.25106392 (11 December 2026; FormalChem pull request 35): `(2500/2297) Z + 3.91 Z^(1/3)`, with Lean-checked radial certificates.
 - A. Shelley, C. F. Yang, D. M. Tartakovsky, hexagon 2611.00325 (2026), and arXiv:2611.19370 (2026): sharp results for helium and lithium.
 - Asymptotic neutrality `N_c/Z -> 1`: Lieb, Sigal, Simon, Thirring (1988), with rates by Fefferman and Seco and by Seco, Sigal and Solovej (1990).
   A manuscript by OpenAI (24 September 2026) states `N_c <= Z + C` with no value for `C`; if so, it is stronger for large enough `Z`.

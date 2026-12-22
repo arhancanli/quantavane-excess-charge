@@ -1,5 +1,9 @@
 # Claim: bosonic atoms of nuclear charge Z bind fewer than 1.3666 Z + O(Z^{1/3}) particles (22 Dec 2026)
 
+> **Correction, 22 December 2026.** Two inputs below, `C = 0.1242` and `D = 0.4433`, are numerical values from arXiv 2511.07582, so this note is conditional on them. `C` is right (we have since proved
+> `C <= 0.1242`), but `D` uses a Gagliardo-Nirenberg constant 0.2812 that is too small: `exp(-|x|^2)` already gives 0.2992. The slope 1.3666 is not affected, the finite values of `N` below are not proved.
+> Earlier work missed here: K. Hu, doi:10.5281/zenodo.25106392 (11 December 2026), `1.4126 Z + 3.044 Z^(1/3)` for `Z >= 10`, conditional on the same constants.
+
 Status: PENDING FRESH REFEREE. Theorem 1 of the parent claim is refereed (accept with fixes); this claim's own steps and its prior art are not.
 Published: N < 1.4811 Z + 3.1516 Z^{1/3} for Z >= 12 (Gonzalez-Brantes et al., arXiv 2511.07582, Nov 2025), improving Lieb's 2Z+1.
 True mean-field limit: 1.21 (Benguria-Lieb, Baumgartner, Solovej), an asymptotic value, not an explicit bound.

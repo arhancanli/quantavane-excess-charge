@@ -7,7 +7,7 @@ The working files behind the result on the front page, including what is unfinis
 |---|---|---|
 | `2026-12-22-pauli-kinetic.md` | `N_c(Z) < 1.0774 Z + 7.59` and the element table | internal referee: accept with fixes, fixes applied (`.REFEREE.md`) |
 | `2026-12-22-excess-charge.md` | the N-point theorem and a first bound, `1.0654 Z + 4.38 Z^(1/3) + 9.62` | internal referee: accept with fixes, fixes applied (`.REFEREE.md`). Its element table is superseded |
-| `2026-12-22-excess-charge-bosons.md` | bosonic atoms, `1.3666 Z + O(Z^(1/3))` | **not refereed, earlier work not searched properly. Do not cite as a result** |
+| `2026-12-22-excess-charge-bosons.md` | bosonic atoms, `1.3666 Z + O(Z^(1/3))` | **not refereed, depends on two borrowed numerical constants, one of them wrong (see the correction in the file). Do not cite as a result** |
 
 The internal referees are separate AI agents that wrote their own programs (`code/referee_check.py`, `code/referee2_*.py`). None of this is peer reviewed.
 
